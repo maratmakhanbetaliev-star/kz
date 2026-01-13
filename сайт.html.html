@@ -1,0 +1,270 @@
+<html>
+<head>
+<title>сайт.html</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #d5b778;}
+.s1 { color: #bcbec4;}
+.s2 { color: #bababa;}
+.s3 { color: #6aab73;}
+.s4 { color: #7a7e85;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+сайт.html</font>
+</center></td></tr></table>
+<pre><span class="s0">&lt;!DOCTYPE </span><span class="s2">html</span><span class="s0">&gt;</span>
+<span class="s0">&lt;html </span><span class="s2">lang</span><span class="s3">=&quot;en&quot;</span><span class="s0">&gt;</span>
+<span class="s0">&lt;head&gt;</span>
+<span class="s0">&lt;meta </span><span class="s2">charset</span><span class="s3">=&quot;UTF-8&quot; </span><span class="s0">/&gt;</span>
+<span class="s0">&lt;meta </span><span class="s2">name</span><span class="s3">=&quot;viewport&quot; </span><span class="s2">content</span><span class="s3">=&quot;width=device-width, initial-scale=1.0&quot; </span><span class="s0">/&gt;</span>
+<span class="s0">&lt;title&gt;</span><span class="s1">MVKENZOO</span><span class="s0">&lt;/title&gt;</span>
+<span class="s0">&lt;link </span><span class="s2">href</span><span class="s3">=&quot;https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap&quot; </span><span class="s2">rel</span><span class="s3">=&quot;stylesheet&quot;</span><span class="s0">&gt;</span>
+<span class="s0">&lt;style&gt;</span>
+ <span class="s1">* {</span>
+   <span class="s1">margin: 0;</span>
+   <span class="s1">padding: 0;</span>
+   <span class="s1">box-sizing: border-box;</span>
+ <span class="s1">}</span>
+ <span class="s1">body {</span>
+   <span class="s1">font-family: 'Montserrat', sans-serif;</span>
+   <span class="s1">background: #0a0a0d;</span>
+   <span class="s1">color: white;</span>
+   <span class="s1">overflow-x: hidden;</span>
+ <span class="s1">}</span>
+
+ <span class="s1">/* ====== HEADER ====== */</span>
+ <span class="s1">header {</span>
+   <span class="s1">width: 100%;</span>
+   <span class="s1">padding: 25px 60px;</span>
+   <span class="s1">display: flex;</span>
+   <span class="s1">justify-content: space-between;</span>
+   <span class="s1">align-items: center;</span>
+   <span class="s1">position: fixed;</span>
+   <span class="s1">top: 0;</span>
+   <span class="s1">left: 0;</span>
+   <span class="s1">z-index: 999;</span>
+   <span class="s1">backdrop-filter: blur(12px);</span>
+   <span class="s1">background: rgba(10,10,13,0.45);</span>
+ <span class="s1">}</span>
+ <span class="s1">header h1 {</span>
+   <span class="s1">font-size: 26px;</span>
+   <span class="s1">font-weight: 900;</span>
+   <span class="s1">letter-spacing: 2px;</span>
+ <span class="s1">}</span>
+ <span class="s1">header nav a {</span>
+   <span class="s1">margin-left: 30px;</span>
+   <span class="s1">text-decoration: none;</span>
+   <span class="s1">color: #aaa;</span>
+   <span class="s1">font-size: 15px;</span>
+   <span class="s1">transition: 0.3s;</span>
+ <span class="s1">}</span>
+ <span class="s1">header nav a:hover {</span>
+   <span class="s1">color: #fff;</span>
+ <span class="s1">}</span>
+
+ <span class="s1">/* ====== HERO SECTION (NEW DESIGN) ====== */</span>
+ <span class="s1">.hero {</span>
+   <span class="s1">height: 100vh;</span>
+   <span class="s1">width: 100%;</span>
+   <span class="s1">display: flex;</span>
+   <span class="s1">align-items: center;</span>
+   <span class="s1">justify-content: center;</span>
+   <span class="s1">position: relative;</span>
+   <span class="s1">padding-top: 120px;</span>
+ <span class="s1">}</span>
+ <span class="s1">.hero-bg {</span>
+   <span class="s1">position: absolute;</span>
+   <span class="s1">width: 100%;</span>
+   <span class="s1">height: 100%;</span>
+   <span class="s1">background: radial-gradient(circle at center, #27273d, #0a0a0d 70%);</span>
+   <span class="s1">z-index: -2;</span>
+ <span class="s1">}</span>
+ <span class="s1">.floating-lights {</span>
+   <span class="s1">position: absolute;</span>
+   <span class="s1">width: 100%;</span>
+   <span class="s1">height: 100%;</span>
+   <span class="s1">overflow: hidden;</span>
+   <span class="s1">z-index: -1;</span>
+ <span class="s1">}</span>
+ <span class="s1">.light {</span>
+   <span class="s1">position: absolute;</span>
+   <span class="s1">width: 200px;</span>
+   <span class="s1">height: 200px;</span>
+   <span class="s1">background: rgba(255,0,150,0.2);</span>
+   <span class="s1">filter: blur(100px);</span>
+   <span class="s1">border-radius: 50%;</span>
+   <span class="s1">animation: float 8s infinite ease-in-out;</span>
+ <span class="s1">}</span>
+ <span class="s1">.light:nth-child(2) { background: rgba(0,150,255,0.25); left: 70%; animation-duration: 10s; }</span>
+ <span class="s1">.light:nth-child(3) { background: rgba(100,255,0,0.22); left: 20%; animation-duration: 12s; }</span>
+
+ <span class="s1">@keyframes float {</span>
+   <span class="s1">0% { transform: translateY(0); }</span>
+   <span class="s1">50% { transform: translateY(-80px); }</span>
+   <span class="s1">100% { transform: translateY(0); }</span>
+ <span class="s1">}</span>
+
+ <span class="s1">.hero-content {</span>
+   <span class="s1">text-align: center;</span>
+   <span class="s1">animation: fadeSlide 1.6s ease forwards;</span>
+   <span class="s1">opacity: 0;</span>
+   <span class="s1">transform: translateY(20px);</span>
+ <span class="s1">}</span>
+ <span class="s1">@keyframes fadeSlide {</span>
+   <span class="s1">to {</span>
+     <span class="s1">opacity: 1;</span>
+     <span class="s1">transform: translateY(0);</span>
+   <span class="s1">}</span>
+ <span class="s1">}</span>
+ <span class="s1">.hero-title {</span>
+   <span class="s1">font-size: 75px;</span>
+   <span class="s1">font-weight: 900;</span>
+   <span class="s1">letter-spacing: 3px;</span>
+   <span class="s1">background: linear-gradient(90deg, #ff009d, #00eaff);</span>
+   <span class="s1">-webkit-background-clip: text;</span>
+   <span class="s1">-webkit-text-fill-color: transparent;</span>
+ <span class="s1">}</span>
+ <span class="s1">.hero-sub {</span>
+   <span class="s1">font-size: 22px;</span>
+   <span class="s1">margin-top: 15px;</span>
+   <span class="s1">color: #ddd;</span>
+   <span class="s1">text-transform: uppercase;</span>
+   <span class="s1">letter-spacing: 4px;</span>
+ <span class="s1">}</span>
+
+ <span class="s1">/* ====== SOCIAL ICONS (NEW STYLE) ====== */</span>
+ <span class="s1">.socials {</span>
+   <span class="s1">margin-top: 45px;</span>
+   <span class="s1">display: flex;</span>
+   <span class="s1">justify-content: center;</span>
+   <span class="s1">gap: 25px;</span>
+ <span class="s1">}</span>
+ <span class="s1">.icon {</span>
+   <span class="s1">width: 55px;</span>
+   <span class="s1">height: 55px;</span>
+   <span class="s1">border-radius: 50%;</span>
+   <span class="s1">background: #111;</span>
+   <span class="s1">display: flex;</span>
+   <span class="s1">align-items: center;</span>
+   <span class="s1">justify-content: center;</span>
+   <span class="s1">transition: 0.3s;</span>
+   <span class="s1">cursor: pointer;</span>
+   <span class="s1">position: relative;</span>
+   <span class="s1">overflow: hidden;</span>
+ <span class="s1">}</span>
+ <span class="s1">.icon:hover {</span>
+   <span class="s1">transform: scale(1.18);</span>
+   <span class="s1">box-shadow: 0 0 18px #ff009d;</span>
+ <span class="s1">}</span>
+ <span class="s1">.icon svg { width: 28px; height: 28px; fill: white; }</span>
+
+ <span class="s0">&lt;/style&gt;</span>
+<span class="s0">&lt;style&gt;</span>
+<span class="s1">/* PRELOADER */</span>
+<span class="s1">#preloader {</span>
+  <span class="s1">position: fixed;</span>
+  <span class="s1">top: 0; left: 0;</span>
+  <span class="s1">width: 100%; height: 100%;</span>
+  <span class="s1">background: #0a0a0d;</span>
+  <span class="s1">display: flex;</span>
+  <span class="s1">align-items: center;</span>
+  <span class="s1">justify-content: center;</span>
+  <span class="s1">z-index: 2000;</span>
+  <span class="s1">animation: none;</span>
+<span class="s1">}</span>
+<span class="s1">#preloader-logo {</span>
+  <span class="s1">font-size: 60px;</span>
+  <span class="s1">font-weight: 900;</span>
+  <span class="s1">color: white;</span>
+  <span class="s1">opacity: 0;</span>
+  <span class="s1">animation: logoAnim 2s ease forwards;</span>
+<span class="s1">}</span>
+<span class="s1">@keyframes logoAnim {</span>
+  <span class="s1">0% { opacity: 0; transform: scale(0.7); }</span>
+  <span class="s1">60% { opacity: 1; transform: scale(1); }</span>
+  <span class="s1">100% { opacity: 0; transform: scale(1.15); }</span>
+<span class="s1">}</span>
+<span class="s0">&lt;/style&gt;</span>
+<span class="s0">&lt;/head&gt;</span>
+<span class="s0">&lt;body&gt;</span>
+<span class="s0">&lt;div </span><span class="s2">id</span><span class="s3">=&quot;preloader&quot;</span><span class="s0">&gt;&lt;div </span><span class="s2">id</span><span class="s3">=&quot;preloader-logo&quot;</span><span class="s0">&gt;</span><span class="s1">MVKENZOO</span><span class="s0">&lt;/div&gt;&lt;/div&gt;</span>
+<span class="s0">&lt;script&gt;</span>
+<span class="s1">window.addEventListener('load', () =&gt; {</span>
+  <span class="s1">setTimeout(() =&gt; {</span>
+    <span class="s1">document.getElementById('preloader').style.opacity = '0';</span>
+    <span class="s1">document.getElementById('preloader').style.transition = '0.6s';</span>
+    <span class="s1">setTimeout(() =&gt; document.getElementById('preloader').style.display = 'none', 600);</span>
+  <span class="s1">}, 2000);</span>
+<span class="s1">});</span>
+<span class="s0">&lt;/script&gt;</span>
+
+
+<span class="s0">&lt;section </span><span class="s2">class</span><span class="s3">=&quot;landing&quot; </span><span class="s2">style</span><span class="s3">=&quot;height:100vh; width:100%; position:relative; overflow:hidden;&quot;</span><span class="s0">&gt;</span>
+  <span class="s0">&lt;img </span><span class="s2">src</span><span class="s3">=&quot;https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvfBTVpBjJZcfTsXCOEb-jEVBmRSFk66XegQ&amp;s&quot;</span>
+       <span class="s2">style</span><span class="s3">=&quot;position:absolute; width:100%; height:100%; object-fit:cover; filter:brightness(0.45);&quot; </span><span class="s0">/&gt;</span>
+
+  <span class="s0">&lt;div </span><span class="s2">style</span><span class="s3">=&quot;position:absolute; top:0; left:0; width:100%; height:100%; 
+              background:linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.85));&quot;</span><span class="s0">&gt;</span>
+  <span class="s0">&lt;/div&gt;</span>
+
+  <span class="s0">&lt;div </span><span class="s2">style</span><span class="s3">=&quot;position:absolute; bottom:120px; left:8%; color:white;&quot;</span><span class="s0">&gt;</span>
+     <span class="s0">&lt;h1 </span><span class="s2">style</span><span class="s3">=&quot;font-size:90px; font-weight:900; letter-spacing:4px;&quot;</span><span class="s0">&gt;</span><span class="s1">MVKENZOO</span><span class="s0">&lt;/h1&gt;</span>
+     <span class="s0">&lt;p </span><span class="s2">style</span><span class="s3">=&quot;font-size:24px; opacity:0.85; margin-top:10px;&quot;</span><span class="s0">&gt;</span><span class="s1">Музыка толқыны менімен бірге сезін</span><span class="s0">&lt;/p&gt;</span>
+
+     <span class="s0">&lt;div </span><span class="s2">style</span><span class="s3">=&quot;display:flex; gap:25px; margin-top:35px;&quot;</span><span class="s0">&gt;</span>
+       <span class="s0">&lt;a </span><span class="s2">href</span><span class="s3">=&quot;https://www.instagram.com/mvkenzoo/&quot; </span><span class="s2">target</span><span class="s3">=&quot;_blank&quot; </span><span class="s2">class</span><span class="s3">=&quot;icon glow-icon&quot;</span><span class="s0">&gt;</span>
+         <span class="s0">&lt;svg </span><span class="s2">viewBox</span><span class="s3">=&quot;0 0 24 24&quot;</span><span class="s0">&gt;&lt;path </span><span class="s2">d</span><span class="s3">=&quot;M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm10 2c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3h10zm-5 3.5A4.5 4.5 0 1 0 16.5 12 4.5 4.5 0 0 0 12 7.5zm0 7.3A2.8 2.8 0 1 1 14.8 12 2.8 2.8 0 0 1 12 14.8zm4.9-8.9a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1z&quot;</span><span class="s0">/&gt;&lt;/svg&gt;</span>
+       <span class="s0">&lt;/a&gt;</span>
+
+       <span class="s0">&lt;a </span><span class="s2">href</span><span class="s3">=&quot;https://www.tiktok.com/@dj.mvkenzoo&quot; </span><span class="s2">target</span><span class="s3">=&quot;_blank&quot; </span><span class="s2">class</span><span class="s3">=&quot;icon glow-icon&quot;</span><span class="s0">&gt;</span>
+         <span class="s0">&lt;svg </span><span class="s2">viewBox</span><span class="s3">=&quot;0 0 24 24&quot;</span><span class="s0">&gt;&lt;path </span><span class="s2">d</span><span class="s3">=&quot;M16 2c.3 1.5 1.3 3.6 4 4v3c-1.8 0-3.5-.6-4.9-1.7V15a5 5 0 1 1-5-5c.3 0 .7 0 1 .1v3.2a2 2 0 1 0 2 2V2h2.9z&quot;</span><span class="s0">/&gt;&lt;/svg&gt;</span>
+       <span class="s0">&lt;/a&gt;</span>
+
+       <span class="s0">&lt;a </span><span class="s2">href</span><span class="s3">=&quot;https://t.me/djmvkenzoo_music&quot; </span><span class="s2">target</span><span class="s3">=&quot;_blank&quot; </span><span class="s2">class</span><span class="s3">=&quot;icon glow-icon&quot;</span><span class="s0">&gt;</span>
+         <span class="s0">&lt;svg </span><span class="s2">viewBox</span><span class="s3">=&quot;0 0 24 24&quot;</span><span class="s0">&gt;&lt;path </span><span class="s2">d</span><span class="s3">=&quot;M9.9 15.6l-.4 4c.6 0 .9-.3 1.2-.6l2.3-2.2 4.7 3.4c.9.5 1.6.2 1.8-.8l3.3-15.3v-.1c.3-1.2-.4-1.7-1.3-1.4L1.6 9.3c-1.2.5-1.2 1.2-.2 1.5l4.9 1.5L18.9 5c.5-.3.9-.1.5.2&quot;</span><span class="s0">/&gt;&lt;/svg&gt;</span>
+       <span class="s0">&lt;/a&gt;</span>
+
+       <span class="s0">&lt;a </span><span class="s2">href</span><span class="s3">=&quot;https://www.youtube.com/@Mvkenzoo_Remix&quot; </span><span class="s2">target</span><span class="s3">=&quot;_blank&quot; </span><span class="s2">class</span><span class="s3">=&quot;icon glow-icon&quot;</span><span class="s0">&gt;</span>
+         <span class="s0">&lt;svg </span><span class="s2">viewBox</span><span class="s3">=&quot;0 0 24 24&quot;</span><span class="s0">&gt;&lt;path </span><span class="s2">d</span><span class="s3">=&quot;M23 7s-.2-1.7-.8-2.4c-.7-.8-1.5-.8-1.9-.9C17.3 3.3 12 3.3 12 3.3h-.1s-5.3 0-8.3.4c-.5.1-1.3.1-1.9.9C.2 5.3 0 7 0 7S0 9 0 11v2s.2 1.7.8 2.4c.7.8 1.5.8 1.9.9 3 .3 8.3.3 8.3.3s5.3 0 8.3-.3c.5-.1 1.3-.1 1.9-.9.6-.7.8-2.4.8-2.4V7zm-14 7.3V8.7l6 2.8-6 2.8z&quot;</span><span class="s0">/&gt;&lt;/svg&gt;</span>
+       <span class="s0">&lt;/a&gt;</span>
+     <span class="s0">&lt;/div&gt;</span>
+  <span class="s0">&lt;/div&gt;</span>
+<span class="s0">&lt;/section&gt;</span>
+
+<span class="s0">&lt;style&gt;</span>
+  <span class="s1">.glow-icon {</span>
+    <span class="s1">width: 60px;</span>
+    <span class="s1">height: 60px;</span>
+    <span class="s1">display:flex;</span>
+    <span class="s1">align-items:center;</span>
+    <span class="s1">justify-content:center;</span>
+    <span class="s1">background:rgba(255,255,255,0.08);</span>
+    <span class="s1">border-radius:50%;</span>
+    <span class="s1">backdrop-filter:blur(6px);</span>
+    <span class="s1">transition:0.35s;</span>
+  <span class="s1">}</span>
+  <span class="s1">.glow-icon:hover { transform: scale(1.1); box-shadow:none; }</span>
+  <span class="s1">.glow-icon svg { fill:white; width:30px; height:30px; }</span>
+<span class="s0">&lt;/style&gt;</span>
+
+
+
+<span class="s4">&lt;!-- ===== NEW BLOCK: ABOUT ARTIST ===== --&gt;</span>
+<span class="s0">&lt;section </span><span class="s2">style</span><span class="s3">=&quot;padding:120px 10%; background:#0e0e12;&quot;</span><span class="s0">&gt;</span>
+  <span class="s0">&lt;h2 </span><span class="s2">style</span><span class="s3">=&quot;font-size:48px; font-weight:900; margin-bottom:25px;&quot;</span><span class="s0">&gt;</span><span class="s1">INFORMATION</span><span class="s0">&lt;/h2&gt;</span>
+  <span class="s0">&lt;p </span><span class="s2">style</span><span class="s3">=&quot;font-size:20px; line-height:1.7; max-width:900px; opacity:0.85;&quot;</span><span class="s0">&gt;</span>
+    <span class="s1">MVKENZOO — Producer,Beatmaker,DJ өзінің танымал ремикс пен авторлық бит - імен танымал.Қазіргі таңда @dekouq [Бекзат Мәулен] атты әншімен танымал.Толығырақ білгіңіз келсе төбеде көрсетілген әлеуметтік желілерге жазылыңыз!</span>
+  <span class="s0">&lt;/p&gt;</span>
+<span class="s0">&lt;/section&gt;</span>
+  <span class="s0">&lt;/div&gt;</span>
+<span class="s0">&lt;/section&gt;</span>
+
+
+<span class="s0">&lt;/body&gt;</span>
+</pre>
+</body>
+</html>
